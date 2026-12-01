@@ -245,6 +245,7 @@ body { padding-bottom: env(safe-area-inset-bottom); }
 }
 .up-date b { display: block; font-size: 16px; font-weight: 800; letter-spacing: -.02em; }
 .up-date span { display: block; font-size: 10.5px; color: var(--ink-3); font-weight: 700; margin-top: 1px; }
+.tag.dday { flex: 0 0 auto; align-self: flex-start; white-space: nowrap; }
 
 .footnote {
   text-align: center; font-size: 11.5px; color: #A2A9BA; margin: 16px 0 0;

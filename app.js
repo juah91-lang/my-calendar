@@ -264,7 +264,7 @@
       var dd = dayDiff(ev.start, today);
       var dday = dd === 0 ? '오늘' : (dd === 1 ? '내일' : 'D-' + dd);
       var span = dayDiff(ev.end, ev.start);
-      var when = span > 0 ? ((d.getMonth() + 1) + '.' + d.getDate() + '~' + (ev.end.getMonth() + 1) + '.' + ev.end.getDate())
+      var when = span > 0 ? ((d.getMonth() + 1) + '.' + d.getDate() + ' ~ ' + (ev.end.getMonth() + 1) + '.' + ev.end.getDate())
                           : timeText(ev);
       var meta = '<span class="tag ' + ev.category + '">' + CAT[ev.category].label + '</span>'
         + '<span>' + escapeHtml(when) + '</span>';
@@ -273,8 +273,10 @@
         + '<div class="up-date"><b>' + d.getDate() + '</b><span>' + (d.getMonth() + 1) + '월</span></div>'
         + '<div class="ev-main">'
         + '<div class="ev-title">' + escapeHtml(ev.title) + '</div>'
-        + '<div class="ev-meta"><span class="tag dday">' + dday + '</span>' + meta.replace(/^<span class="tag [a-z]+">[^<]*<\/span>/, '') + '</div>'
-        + '</div></li>';
+        + '<div class="ev-meta">' + meta + '</div>'
+        + '</div>'
+        + '<span class="tag dday">' + dday + '</span>'
+        + '</li>';
     }).join('');
   }
 
@@ -317,12 +319,7 @@
     document.getElementById('grid').addEventListener('click', function (e) {
       var cell = e.target.closest('.cell');
       if (!cell) return;
-      var k = cell.getAttribute('data-date');
-      if (state.selected === k) {
-        selectDate(k, false);
-      } else {
-        selectDate(k, false);
-      }
+      selectDate(cell.getAttribute('data-date'), false);
     });
 
     document.getElementById('prevBtn').addEventListener('click', function () { shiftMonth(-1); });
