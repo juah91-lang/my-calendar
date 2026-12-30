@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:10:00+09:00",
+  "updated": "2026-12-31T08:55:58+09:00",
   "timezone": "Asia/Seoul",
   "note": "end는 마지막 날을 포함합니다. 여러 날 일정은 start~end 모두 잡히고, 하루 일정은 end를 생략하거나 start와 같게 둡니다.",
   "events": [
@@ -64,6 +64,15 @@
       "end": "2026-12-13",
       "category": "personal",
       "location": "포항"
+    },
+    {
+      "id": "a-sangdam-20270105",
+      "title": "학부모 상담",
+      "start": "2027-01-05",
+      "startTime": "14:30",
+      "category": "academy",
+      "location": "",
+      "memo": "상담 녹음 후 세잎에게 공유하여 정리 예정"
     },
     {
       "id": "g-birthday-20271015",
